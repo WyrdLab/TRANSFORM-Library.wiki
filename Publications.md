@@ -1,6 +1,6 @@
 The following list of publications have been organized in categories and then by date (newest first). The publications include material both directly regarding TRANSFORM and work which used the library.
 
-If you used TRANSFORM in your published work let's add reference!
+* **If you used TRANSFORM in your published work let's add your reference below**
 
 # Publications
 
