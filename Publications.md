@@ -4,8 +4,6 @@ The following list of publications have been organized in categories and then by
 
 ## Journal Articles:
 
-* Greenwood, M. S., Cetiner, M. S., Harrison, T. J., Fugate, D., “A Templated Approach for Multi-Physics Modeling of Hybrid Energy Systems in Modelica,” Process Integration and Optimization for Sustainability, In Press, 2017.
-
 * Rader, J. D., Greenwood, M. S., “Verification of Modelica-Based Models with Analytical Solutions for Tritium Diffusion,” Nuclear Technology, In Press, 2017.
 
 ## Technical Reports:
