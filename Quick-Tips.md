@@ -1,0 +1,1 @@
+- If large Dymola models are bogging you down, try putting `Hidden.CachedImagePaint=true` in the command line.
