@@ -21,17 +21,17 @@ Unit tests are automagically added to the regression system from a python script
 
 1. The model to be added must be put in a package labeled `Examples` complete with the icon extension `TRANSFORM.Icons.ExamplesPackage`.
 
-     ![image](/images/troubleshooting/1_fluid.png)
+     [[/images/troubleshooting/1_fluid.png]]
 
 1. The model to be added must also extend the icon `TRANSFORM.Icons.Example` at the highest level.
      - **Note:** Currently a model's unit test in an `Examples` package can not have the same name as any other model in any other `Examples` package, regardless of path. I know, I know... super lame. This is a current "feature" of the buildingspy regression system we are piggybacking :pig2:. Fortunately, when you run the regression test system you'll get a friendly reminder letting you know you need to change it.
 
-     ![image](/images/troubleshooting/2_rankine.png)
+     [[/images/troubleshooting/2_rankine.png]]
 
 1. The unit test model `TRANSFORM.Utilities.ErrorAnalysis.UnitTests` must be placed on the model with the default name `unitTests`.
      - **Note:** The variable(s) set to `unitTest.x` will be added to the regression system. `unitTest.x_reference` provides a place to put the expected result if desired to make a comparison from the IDE. However, values other than `x` from `UnitTests` are not saved to the regression test reference result file.
 
-     ![image](/images/troubleshooting/3_unit.png)
+     [[/images/troubleshooting/3_unit.png]]
 
 1. Lots of extraneous files get put to a Modelica library during development. Before running the python scripts to add files to the regression system you need to clean up files, either manually or using a directory saving approach (*recommended*) described below.
      - (From IDE) Right-click `TRANSFORM` and check "Store as one file".
