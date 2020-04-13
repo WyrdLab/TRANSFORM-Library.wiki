@@ -27,4 +27,3 @@ The following list of publications have been organized in categories and then by
 * Greenwood, M. S., Harrison, T. J., Qualls, L., Cetiner, M. S., Yigitoglu, A. G., Fugate, D. L., “Nuclear Hybrid Energy Systems: Design, Modelica and Simulation, Analysis, and Optimization,” Nuclear Science Engineering Directorate Advisory Committee Meeting, May 3, Oak Ridge, TN, USA, 2017. - POSTER
 * Greenwood, M. S., “Nuclear Hybrid Energy Systems: Using Modelica to Model NHES Systems,” North America Modelica Users’ Group Conference, September 28-29, Troy, MI, USA, 2016.
 * Greenwood, M. S., “Dynamic Thermal Hydraulic Modeling TRANSFORM-ed: An Introduction to Modelica,” 4th Annual Oak Ridge Post-Doctoral Associate Research Symposium, August 8, Oak Ridge, TN, USA, 2016.
-
