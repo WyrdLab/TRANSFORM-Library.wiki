@@ -2,6 +2,7 @@
 - If large Dymola models are bogging you down, try putting `Hidden.CachedImagePaint=true` in the command line.
 
 # Dymola Python Interface
+- Relevant reference: https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface
 ## Anaconda
 ### Windows
 - In Explorer, go to your Anaconda path.
