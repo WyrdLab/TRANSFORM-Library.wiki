@@ -2,9 +2,15 @@
 - If large Dymola models are bogging you down, try putting `Hidden.CachedImagePaint=true` in the command line.
 
 # Dymola Python Interface
+## List of Commands
+- Found in your Dymola installation folder.
+    - e.g., `C:\Program Files\Dymola 2021\Modelica\Library\python_interface\doc\genindex.html`
+
+
+## Installation
 - Relevant reference: https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface
-## Anaconda
-### Windows
+### Anaconda
+#### Windows
 - In Explorer, go to your Anaconda path.
     - e.g., `C:\Users\USERNAME\AppData\Local\Continuum\anaconda3\Lib\site-packages`
     - AppData is a "hidden" folder and can be seen by going to `View` and checking `Hidden Items`
