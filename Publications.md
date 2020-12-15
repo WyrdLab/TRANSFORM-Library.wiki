@@ -5,9 +5,8 @@ The following list of publications have been organized in categories and then by
 # Publications
 
 ## Journal Articles:
-
-* Greenwood, Michael Scott, Betzler, Benjamin R., Qualls, A. Lou, Yoo, Junsoo, and Rabiti, Cristian. Demonstration of the Advanced Dynamic System Modeling Tool TRANSFORM in a Molten Salt Reactor Application via a Model of the Molten Salt Demonstration Reactor. United States: N. p., 2019. Web. doi:10.1080/00295450.2019.1627124.
-* Greenwood, Michael Scott, and Betzler, Benjamin R. Modified Point-Kinetics Model for Neutron Precursors and Fission Product Behavior for Fluid-Fueled Molten Salt Reactors. United States: N. p., 2018. Web. doi:10.1080/00295639.2018.1531619.
+* M. Scott Greenwood, Benjamin R. Betzler, A. Lou Qualls, Junsoo Yoo & Cristian Rabiti (2020) "Demonstration of the Advanced Dynamic System Modeling Tool TRANSFORM in a Molten Salt Reactor Application via a Model of the Molten Salt Demonstration Reactor," Nuclear Technology, 206:3, 478-504, DOI: 10.1080/00295450.2019.1627124
+* M. Scott Greenwood & Ben Betzler (2019) "Modified Point-Kinetics Model for Neutron Precursors and Fission Product Behavior for Fluid-Fueled Molten Salt Reactors," Nuclear Science and Engineering, 193:4, 417-430, DOI: 10.1080/00295639.2018.1531619
 * Rader, J. D., Greenwood, M. S., “Verification of Modelica-Based Models with Analytical Solutions for Tritium Diffusion,” Nuclear Technology, In Press, 2017.
 
 ## Technical Reports:
