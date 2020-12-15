@@ -10,9 +10,11 @@ The following list of publications have been organized in categories and then by
 * Jordan D. Rader, M. Scott Greenwood & Paul W. Humrickhouse (2018) "Verification of Modelica-Based Models with Analytical Solutions for Tritium Diffusion," Nuclear Technology, 203:1, 58-65, DOI: 10.1080/00295450.2018.1431505 - https://www.osti.gov/biblio/1454407
 
 ## Technical Reports:
-
 * Rabiti, C., Epiney, A.S., Talbot, P., Kim, J.S., Guler Yigitoglu, A., Greenwood, M.S., Cetiner, S.M., Ganda, F., Maronati, G., “Status Report on Modelling and Simulation Capabilities for Nuclear-Renewable Hybrid Energy Systems,” Idaho National Laboratory, September, 2017.
-* Greenwood, M. S., Cetiner, M. S., Fugate, D. L., “Nuclear Hybrid Energy System Model Stability Testing,” ORNL/TM-2017/153, March, 2017.
+* Greenwood, M. S., Cetiner, M. S., Fugate, D. L., “Nuclear Hybrid Energy System Model Stability Testing,” ORNL/TM-2017/153, March, 2017. 10.2172/1354665 - https://www.osti.gov/biblio/1354665
+* Harrison, T.J., Greenwood, M.S.: Nuclear Hybrid Energy Systems Initial Integrated Case Study Development and Analysis. Oak Ridge National Laboratory, Oak Ridge, TN (United States) (2016). 10.2172/1339399 - https://www.osti.gov/biblio/1339399
+* Cetiner, S.M., Muhlheim, M.D., Guler Yigitoglu, A., Belles, R.J., Greenwood, M.S., Harrison, T.J., Denning, R.S., Bonebrake, C.A., Dib, G., Grabaskas, D., Brunett, A.J.: Supervisory Control System for Multi-­Modular Advanced Reactors. Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States), Oak Ridge, TN (United States) (2016). 10.2172/1615832 - https://www.osti.gov/biblio/1615832
+* Cetiner, S.M., Greenwood, M.S., Harrison, T.J., Qualls, A.L., Guler Yigitoglu, A., Fugate, D.W.: Nuclear Hybrid Energy Systems FY16 Modeling Efforts at ORNL. Oak Ridge National Laboratory, Oak Ridge, TN (United States) (2016). 10.2172/1338537 - https://www.osti.gov/biblio/1338537
 * Hale, R., Fugate, D.L., Cetiner, S.M., Ball, S.J., Qualls, A.L., Batteh, J.J., 2015. Update on ORNL TRANSFORM Tool: Preliminary Architecture/Modules for High-Temperature Gas-Cooled Reactor Concepts and Update on ALMR Control (No. ORNL/SPR--2015/367). Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States).
 
 ## Conference Papers:
