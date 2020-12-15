@@ -10,6 +10,12 @@ The following list of publications have been organized in categories and then by
 * Jordan D. Rader, M. Scott Greenwood & Paul W. Humrickhouse (2018) "Verification of Modelica-Based Models with Analytical Solutions for Tritium Diffusion," Nuclear Technology, 203:1, 58-65, DOI: 10.1080/00295450.2018.1431505 - https://www.osti.gov/biblio/1454407
 
 ## Technical Reports:
+* Greenwood, M.S., McMurray, J.: Prototype Demonstration of an Integration of a Gibbs Energy Minimizer with TRANSFORM for Molten Salt Reactor Mass Accountancy Studies. Oak Ridge National Lab. (ORNL), Oak Ridge, TN (United States), Oak Ridge, TN (United States) (2020). 10.2172/1706249 - https://www.osti.gov/biblio/1706249
+* Greenwood, M.S., Yigitoglu, A.G., Rader, J.D., Tharp, W., Poore, M., Belles, R., Zhang, B., Cumberland, R., Muhlheim, M.: Integrated Energy System Investigation for the Eastman Chemical Company, Kingsport, TN Facility. Oak Ridge National Lab. (ORNL), Oak Ridge, TN (United States) (2020). 10.2172/1649227 - https://www.osti.gov/biblio/1649227
+* Greenwood, M.S., De Wet, D.: Status Report on the MSRE Transform Model for Thermal-Hydraulic Benchmarking. (2019). 10.2172/1615806 - https://www.osti.gov/biblio/1615806
+* Greenwood, M.S., Guler Yigitoglu, A., Harrison, T.J.: Nuclear Hybrid Energy Systems South East Regional Case Progress Report. (2018). 10.2172/1495965 - https://www.osti.gov/biblio/1495965
+* Greenwood, M.S., Betzler, B.R., Qualls, A.L.: Dynamic System Models for Informing Licensing and Safeguards Investigations of Molten Salt Reactors. Oak Ridge National Lab. (ORNL), Oak Ridge, TN (United States) (2018). 10.2172/1456790 - https://www.osti.gov/biblio/1456790; Rev 1: 10.2172/1566973 - https://www.osti.gov/biblio/1566973
+* Greenwood, M.S., Cetiner, S.M., Harrison, T.J., Fugate, D.L.: A Templated Approach for Multi-Physics Modeling of Hybrid Energy Systems in Modelica. Oak Ridge National Lab. (ORNL), Oak Ridge, TN (United States) (2017). 10.2172/1427611 - https://www.osti.gov/biblio/1427611
 * Rabiti, C., Epiney, A.S., Talbot, P., Kim, J.S., Guler Yigitoglu, A., Greenwood, M.S., Cetiner, S.M., Ganda, F., Maronati, G., “Status Report on Modelling and Simulation Capabilities for Nuclear-Renewable Hybrid Energy Systems,” Idaho National Laboratory, September, 2017.
 * Greenwood, M. S., Cetiner, M. S., Fugate, D. L., “Nuclear Hybrid Energy System Model Stability Testing,” ORNL/TM-2017/153, March, 2017. 10.2172/1354665 - https://www.osti.gov/biblio/1354665
 * Harrison, T.J., Greenwood, M.S.: Nuclear Hybrid Energy Systems Initial Integrated Case Study Development and Analysis. Oak Ridge National Laboratory, Oak Ridge, TN (United States) (2016). 10.2172/1339399 - https://www.osti.gov/biblio/1339399
@@ -27,12 +33,3 @@ The following list of publications have been organized in categories and then by
 * Greenwood, M.S., Betzler, B.R.: Kinetic Precursor Drift Model for Fluid-Fueled Molten Salt Reactors. In: Transactions of the American Nuclear Society. , Philadelphia, PA (2018) - https://www.osti.gov/biblio/1456804
 * Greenwood, M. S., Fugate, D. L., Cetiner, M. S., “Control Systems for a Dynamic Multi-Physics Model of a Nuclear Hybrid Energy System,” American Nuclear Society Embedded Conference: 10th International Topical Meeting on Nuclear Plant Instrumentation, Control and Human Machine Interface Technologies, June 11- 15, San Francisco, CA, USA, 2017. - https://www.osti.gov/biblio/1352794
 * Greenwood, M. S., “Component Development for Nuclear Hybrid Energy Systems,” 12th International Modelica Conference, May 15-17, Prague, Czech Republic, 2017. - https://www.osti.gov/biblio/1352772
-
-## Presentations (no paper):
-
-* Greenwood, M. S., “Nuclear Hybrid Energy Systems: Design, Simulation, Analysis and Optimization,” Dymola User Day, November 7, Auburn Hills, MI, USA, 2017.
-* Greenwood, M. S., “Enabling Multi-Physics Hybrid Energy System Modeling,” 5th Annual Oak Ridge Post-Doctoral Associate Research Symposium, August 18, Oak Ridge, TN, USA, 2017.
-* Greenwood, M. S., “Nuclear Hybrid Energy Systems and Discretized Models,” North America Modelica Users’ Group Conference, August 3-4, Menlo Park, CA, USA, 2017.
-* Greenwood, M. S., Harrison, T. J., Qualls, L., Cetiner, M. S., Yigitoglu, A. G., Fugate, D. L., “Nuclear Hybrid Energy Systems: Design, Modelica and Simulation, Analysis, and Optimization,” Nuclear Science Engineering Directorate Advisory Committee Meeting, May 3, Oak Ridge, TN, USA, 2017. - POSTER
-* Greenwood, M. S., “Nuclear Hybrid Energy Systems: Using Modelica to Model NHES Systems,” North America Modelica Users’ Group Conference, September 28-29, Troy, MI, USA, 2016.
-* Greenwood, M. S., “Dynamic Thermal Hydraulic Modeling TRANSFORM-ed: An Introduction to Modelica,” 4th Annual Oak Ridge Post-Doctoral Associate Research Symposium, August 8, Oak Ridge, TN, USA, 2016.
