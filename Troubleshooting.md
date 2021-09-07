@@ -18,3 +18,15 @@ __Possible Solution__
 1. If changing your solver didn't work, take a good hard look at your initial conditions and make sure they are not too wonky.
 1. If initial conditions didn't work, try revamping how your model is put together -- of course first check to make sure you have good modeling practices (i.e., no volumes connected to volumes).
 1. If that doesn't work that I don't really know what to tell you... Time to start over or simplify your model :frowning2: 
+
+## Very Large Models Failing Early On
+
+There is a limitation on how much memory may be used in certain ways - [32 vs 64 bit](https://pvs-studio.com/en/blog/posts/k0036/). This can cause large Modelica models to mysteriously fail.
+
+__Possible Solution__
+
+----
+
+In the command window, ensure you are compiling with 64-bit. This increases the permitted memory usage and has worked in some cases.
+
+`Advanced.CompileWith64 = 2`
