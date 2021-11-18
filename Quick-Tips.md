@@ -1,3 +1,42 @@
+# Beginner TRANSFORM Modeling Tips
+
+1. Connecting Components Together: "Flow" vs "States"(i.e., "non-flows")
+    - Make sure you are alternating flows and states
+    - A “flow” is usually indicated by a filled circle. Flows are valves, resistances, velocities, mass flow rates, etc.
+    - A “state” is usually indicated by an open circle (or a filled circle with another circle around it for GenericPipes). States are, well, states like pressure, enthalpy, temperature, etc.
+    - You may be familiar with pressure-velocity coupling numeric schemes like SIMPLE, SIMPLER or SIMPLEC and others that appear in other dynamic fluid systems codes. If you aren’t, I would suggest you read about the reasons behind state/flow alternation.
+    - If your model is having problems, check for state/flow alternation. You can determine whether a port is a state or flow by floating over it in the GUI, or doing a right-click “Open Class in New Tab”.
+    - This open/closed circle alternation also applies to other types of systems (notably heat transfer systems). You will now be on the lookout for it. It’s not just for aesthetics, there is a numerical purpose. 
+
+1. Small Volumes and Resistances for Numerical Assistance to the Solver	
+    - When having problems try adding small volumes or resistances. This helps break non-linear terms (see below).
+
+1. Non-Linearities and Numerical Jacobians
+   - Avoid non-linear terms and numerical Jacobians. You can see how many non-linear terms you have when doing a Translation. Check the Logs>Translation>Statistics. You want to see something like:
+
+        ```
+        Sizes of linear systems of equations: {​​​​​​​​​2, 2}​​​​​​​​​
+        Sizes after manipulation of the linear systems: {​​​​​​​​​0, 0}​​​​​​​​​
+        Sizes of nonlinear systems of equations: {​​​​​​​​​ }​​
+        Sizes after manipulation of the nonlinear systems: {​​​​​​​​​ }​​​​​​​​​
+        Number of numerical Jacobians: 0
+        ```
+
+    - If you have non-linear terms there will be another drop down thing that tells you which variables are part of the non-linear systems.
+    - You may also see a separate set of “sizes” for the initialization problem.
+    - Sometimes non-linear terms are inevitable/desirable. For example, when using steady-state initialization, non-linear terms are often a necessity. You can still use these diagnostics to minimize the number of non-linear terms in your initialization problem.
+    - If you have non-linear terms and you cannot see what they are, you may need to turn on Simulation>Setup>Translation>List non-linear iteration variables.
+	
+1. Check the initial conditions.	
+    - Default initial conditions can be quite bad.		
+    - The `DynamicFreeInitial` choice mostly uses your input. However, it sometimes will change things if it determines some kind of numeric conflict (like what I mentioned earlier about the reason for your crashing).
+    - You can try using the SteadyState initialization options. These can be quite handy, however they often only work for smaller models.	
+	
+1. Learn how to use a PID controller and the Parameter Sweep feature to help you tune models		
+    - PID controller combined with SteadyState initialization can help you determine where your model will settle and can be quite useful and time-saving.
+    - Parameter Sweep (available in Simulation>Sweep Parameters) allows you to quickly explore things. Note you can only sweep “parameter”s which are specific type of time-invariant data. Sometimes you can need to go to the text view to see what things are parameters. You can also make dummy parameters and put them in as the value for an Input (“input” is a keyword for a time-dependent variable that is provided by the user).
+
+
 # Dymola Flags
 - If large Dymola models are bogging you down, try putting `Hidden.CachedImagePaint=true` in the command line.
 
