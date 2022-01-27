@@ -38,7 +38,8 @@
 
 
 # Dymola Flags
-- If large Dymola models are bogging you down, try putting `Hidden.CachedImagePaint=true` in the command line.
+- If Dymola models with lots of components are slowing the GUI down: `Hidden.CachedImagePaint=true`
+- Simulations with large RAM requirements may be handled with: `Advanced.CompileWith64 = 2`
 
 # Dymola Python Interface
 ## List of Commands
