@@ -39,7 +39,7 @@
 # Dymola Flags
 - If Dymola models with lots of components are slowing the GUI down: `Hidden.CachedImagePaint=true`
 - Simulations with large RAM requirements may be handled with: `Advanced.CompileWith64 = 2`
-- Dark Mode: On the shortcut to Dymola, right click and got to "Properties". Then enter `-dark` at the end of "Target".
+- Dark Mode: On the shortcut to Dymola, right click and got to "Properties". Then enter `- dark` at the end of "Target".
 
     ![image](https://user-images.githubusercontent.com/16640158/153611036-c41b9c82-6197-45d6-ba85-588aa5bc964d.png)
 
