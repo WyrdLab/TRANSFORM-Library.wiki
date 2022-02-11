@@ -36,10 +36,12 @@
     - PID controller combined with SteadyState initialization can help you determine where your model will settle and can be quite useful and time-saving.
     - Parameter Sweep (available in Simulation>Sweep Parameters) allows you to quickly explore things. Note you can only sweep “parameter”s which are specific type of time-invariant data. Sometimes you can need to go to the text view to see what things are parameters. You can also make dummy parameters and put them in as the value for an Input (“input” is a keyword for a time-dependent variable that is provided by the user).
 
-
 # Dymola Flags
 - If Dymola models with lots of components are slowing the GUI down: `Hidden.CachedImagePaint=true`
 - Simulations with large RAM requirements may be handled with: `Advanced.CompileWith64 = 2`
+- Dark Mode: On the shortcut to Dymola, right click and got to "Properties". Then enter `-dark` at the end of "Target".
+
+    ![image](https://user-images.githubusercontent.com/16640158/153611036-c41b9c82-6197-45d6-ba85-588aa5bc964d.png)
 
 # Dymola Python Interface
 ## List of Commands
