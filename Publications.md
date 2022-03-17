@@ -5,6 +5,7 @@ The following list of publications have been organized in categories and then by
 # Publications
 
 ## Journal Articles:
+* Poschmann, Max, Markus H.A. Piro, and M. Scott Greenwood. “Dynamic Mass Accountancy Modeling of a Molten Salt Reactor Using Equilibrium Thermodynamics.” Nuclear Engineering and Design 390 (April 2022): 111695. https://doi.org/10.1016/j.nucengdes.2022.111695.
 * M. Scott Greenwood, Benjamin R. Betzler, A. Lou Qualls, Junsoo Yoo & Cristian Rabiti (2020) "Demonstration of the Advanced Dynamic System Modeling Tool TRANSFORM in a Molten Salt Reactor Application via a Model of the Molten Salt Demonstration Reactor," Nuclear Technology, 206:3, 478-504, DOI: 10.1080/00295450.2019.1627124 - https://www.osti.gov/biblio/1543221
 * M. Scott Greenwood & Ben Betzler (2019) "Modified Point-Kinetics Model for Neutron Precursors and Fission Product Behavior for Fluid-Fueled Molten Salt Reactors," Nuclear Science and Engineering, 193:4, 417-430, DOI: 10.1080/00295639.2018.1531619 - https://www.osti.gov/biblio/1484139
 * Jordan D. Rader, M. Scott Greenwood & Paul W. Humrickhouse (2018) "Verification of Modelica-Based Models with Analytical Solutions for Tritium Diffusion," Nuclear Technology, 203:1, 58-65, DOI: 10.1080/00295450.2018.1431505 - https://www.osti.gov/biblio/1454407
