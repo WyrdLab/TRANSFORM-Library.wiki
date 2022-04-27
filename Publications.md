@@ -25,6 +25,7 @@ The following list of publications have been organized in categories and then by
 * Hale, R., Fugate, D.L., Cetiner, S.M., Ball, S.J., Qualls, A.L., Batteh, J.J., 2015. Update on ORNL TRANSFORM Tool: Preliminary Architecture/Modules for High-Temperature Gas-Cooled Reactor Concepts and Update on ALMR Control (No. ORNL/SPR--2015/367). Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States).
 
 ## Conference Papers:
+* Greenwood, M.S., Skutnik, S.E., Betzler, B.R., and Dion, M.P.: Source Term and Depletion Coupling with Dynamic System Modeling Solutions for Fuel Cycle Operations. In: Proceeding of the 19th International Topical Meeting on Nuclear Reactor Thermal Hydraulics (NURETH-19), Virtual Meeting, March 6-11 (2022) - ISBN: 9789076971261.
 * Rader, J.D., and Norby, T.P.: Development of Multi-Purpose Dynamic Nuclear Thermal Rocket System Models. In: Proceedings of Nuclear and Emerging Technologies for Space (NETS), Oak Ridge, Tennessee, United States (2021) - https://www.osti.gov/biblio/1814335
 * Rader, J.D., and Smith, M.B.R.: Dynamic Nuclear Thermal Rocket and Engine Modeling. In: Proceedings of Nuclear and Emerging Technologies for Space (NETS), Knoxville, Tennessee, United States (2020) - https://www.osti.gov/biblio/1661248
 * Huning, A., Greenwood, M. S., McDuffee, J., Thoms, K.: Design and Modeling of a Liquid-Fuel Salt Experiment for the Versatile Test Reactor. In: Transactions of the American Nuclear Society - Volume 121. pp. 1415–1418. AMNS (2019) - https://www.osti.gov/biblio/1607131
