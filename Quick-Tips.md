@@ -53,7 +53,7 @@
 - Relevant reference: https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface
 ### Anaconda
 #### Windows
-- In Explorer, go to your Anaconda path.
+- In Explorer, go to your Anaconda path. Open the Anaconda prompt and enter `where python` to locate.
     - e.g., `C:\Users\USERNAME\AppData\Local\Continuum\anaconda3\Lib\site-packages`
     - AppData is a "hidden" folder and can be seen by going to `View` and checking `Hidden Items`
 - Create a text file and rename to a reasonable name
